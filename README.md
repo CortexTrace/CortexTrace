@@ -6,6 +6,10 @@ CortexTrace Security is an offensive security consultancy. With your written aut
 
 Our registered office is in Melbourne, Australia, and our testers work across the United States, the United Kingdom, Australia, East Africa, Europe and the Middle East. Individual consultants hold qualifications such as OSCP, OSWE, OSEP, OSED, OSCE3 and CISM.
 
+## Open source
+
+[RaadMap](https://github.com/CortexTrace/raadmap) is our open source network port and service scanner. It names services on TCP and UDP from its own fingerprint database, finds hosts on the local network, matches versions against a local vulnerability index and writes a single file HTML report. Signed releases for macOS, Linux, Windows and FreeBSD, under Apache 2.0. Read more on the [CortexTrace blog](https://cortextrace.com/blog/raadmap-open-source-network-scanner/).
+
 ## What we do
 
 ### [Penetration testing](https://cortextrace.com/pentest/)
